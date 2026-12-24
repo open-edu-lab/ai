@@ -41,6 +41,15 @@ npm run dev
 
 브라우저에서 `http://localhost:3000` 접속
 
+### 스케치 교체 테스트
+
+의존성을 설치한 뒤 아래 명령을 실행하세요. 테스트가 프런트엔드를 직접 실행하고 스케치 API 응답을 모의하므로 백엔드와 API 키는 필요 없습니다.
+
+```bash
+npx playwright install chromium
+npm test
+```
+
 ## 🔧 API 연동 설정
 
 ### KIPRIS 특허 검색 API 연동
